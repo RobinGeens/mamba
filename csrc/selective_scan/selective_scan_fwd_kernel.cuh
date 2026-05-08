@@ -71,9 +71,7 @@ struct Selective_Scan_fwd_kernel_traits {
 
 
 // Dummy wrapper for exp2f
-// !RG this replaces the actual exp2f with a hardware model
 __device__ __forceinline__ float dummy_exp2f(float x) {
-    // return x; // Test: this gives near 0% accuracy
     return exp2f(x);
 }
 
